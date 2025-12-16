@@ -1,0 +1,303 @@
+Enter
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أسلام القريناوي | مهندس برمجة وذكاء اصطناعي</title>
+
+  <!-- Google Font Arabic -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --blue:#e8f4ff;
+      --green:#e9f7ef;
+      --white:#ffffff;
+      --main:#0d6efd;
+      --text:#333;
+    }
+
+    *{
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family:'Cairo', sans-serif;
+    }
+
+    body{
+      margin:0;
+      background:#f9f9f9;
+      color:var(--text);
+    }
+
+    section{
+      padding:60px 20px;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:40px;
+      color:var(--main);
+    }
+
+    /* ===== Header ===== */
+    header{
+      background:linear-gradient(to left,var(--blue),var(--green));
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero img{
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      background:#ddd;
+      margin-bottom:20px;
+      object-fit: cover; /* لضمان عدم تشوه الصورة داخل الدائرة */
+      border: 4px solid var(--white); /* إطار أبيض جمالي للصورة */
+    }
+
+    .hero h1{
+      font-size:2.2rem;
+      margin:10px 0;
+    }
+
+    .hero p{
+      font-size:1.1rem;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      background:var(--main);
+      color:#fff;
+      padding:12px 25px;
+      border-radius:25px;
+      text-decoration:none;
+      display:inline-block;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+      opacity:0.9;
+    }
+
+    /* ===== Cards ===== */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:var(--white);
+      padding:20px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.05);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    /* ===== Initiative / Lists ===== */
+    ul{
+      max-width:600px;
+      margin:auto;
+      list-style:none;
+      padding:0;
+    }
+
+    ul li{
+      background:var(--white);
+      padding:15px;
+      margin-bottom:10px;
+      border-radius:10px;
+    }
+
+    /* ===== Skills ===== */
+    .skill{
+      max-width:600px;
+      margin:15px auto;
+    }
+
+    .skill span{
+      display:block;
+      margin-bottom:5px;
+    }
+
+    .bar{
+      background:#ddd;
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .bar div{
+      height:10px;
+      background:var(--main);
+      width:0;
+      transition:1s;
+    }
+
+    /* ===== Contact ===== */
+    .contact-box{
+      max-width:600px;
+      margin:auto;
+      background:var(--white);
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+    }
+
+    .copy-btn{
+      margin-top:10px;
+      background:#198754;
+      color:#fff;
+      border:none;
+      padding:8px 15px;
+      border-radius:20px;
+      cursor:pointer;
+    }
+
+    /* ===== Back to top ===== */
+    #topBtn{
+      position:fixed;
+      bottom:20px;
+      left:20px;
+      background:var(--main);
+      color:#fff;
+      border:none;
+      border-radius:50%;
+      width:45px;
+      height:45px;
+      display:none;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== Home ===== -->
+<header id="home">
+  <div class="hero">
+    <!-- تم إضافة رابط الصورة هنا -->
+    <img src="https://www2.0zz0.com/2025/12/16/19/122345851.jpg" alt="أسلام القريناوي">
+    <h1>أسلام القريناوي</h1>
+    <p>مهندس برمجة حاسوب وذكاء الاصطناعي | عضو في مبادرة نَفَس شبابي</p>
+    <a href="#contact" class="btn">تواصل معي</a>
+  </div>
+</header>
+
+<!-- ===== About ===== -->
+<section id="about">
+  <h2>نبذة تعريفية</h2>
+  <p style="max-width:700px;margin:auto;text-align:center;">
+    أنا أسلام القريناوي من عمّان، مهندس في مجال الذكاء الاصطناعي وبرمجة الحاسوب،
+    لدي خبرة في تقديم الورش والدورات الأونلاين والوجاهية مع القدرة على إيصال
+    المفاهيم النفسية بأسلوب مبسّط ومؤثر.
+  </p>
+
+  <div class="cards" style="margin-top:40px;">
+    <div class="card">🎓<br>بكالوريوس علم البيانات والذكاء الاصطناعي<br>جامعة عجلون الوطنية</div>
+    <div class="card">🎂<br>العمر<br>19 سنة</div>
+    <div class="card">💼<br>سنوات الخبرة<br>2+</div>
+    <div class="card">🧠<br>عدد الورشات<br>5+</div>
+  </div>
+</section>
+
+<!-- ===== Initiative ===== -->
+<section id="initiative">
+  <h2>مبادرة نَفَس شبابي</h2>
+  <p style="text-align:center;">مبادرة شبابية تهدف لتمكين الشباب نفسيًا وفكريًا بأسلوب قريب وواقعي.</p>
+
+  <ul>
+    <li>الالتزام بالصلاة والمحافظة عليها</li>
+    <li>تأثير السوشال ميديا</li>
+    <li>تعديل السلوك</li>
+    <li>حب الذات</li>
+  </ul>
+</section>
+
+<!-- ===== What Makes Me Different ===== -->
+<section>
+  <h2>ما الذي يميزني؟</h2>
+  <ul>
+    <li>تبسيط المفاهيم النفسية باللهجة المحلية</li>
+    <li>خلق تفاعل وأثر حقيقي خلال الورشات</li>
+    <li>إنشاء مواقع باستخدام الذكاء الاصطناعي</li>
+    <li>سريع التعلم واكتساب المهارات</li>
+    <li>مهارات قيادية وتنظيم الفرق</li>
+    <li>حضور قوي أمام الكاميرا وصناعة محتوى مؤثر</li>
+  </ul>
+</section>
+
+<!-- ===== Achievements ===== -->
+<section>
+  <h2>الإنجازات</h2>
+  <ul>
+    <li>تقديم تدريبات مؤثرة في عدة محافظات</li>
+    <li>شراكات مع مؤسسة ولي العهد ومراكز الشباب</li>
+    <li>قيادة فريق متعدد التخصصات</li>
+  </ul>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills">
+  <h2>المهارات</h2>
+
+  <div class="skill">
+    <span>التواصل الفعّال</span>
+    <div class="bar"><div style="width:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>التحدث أمام الكاميرا</span>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <span>قيادة وتنظيم الفرق</span>
+    <div class="bar"><div style="width:80%"></div></div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact">
+  <h2>تواصل معي</h2>
+
+  <div class="contact-box">
+    <p>📧 alqrnawyeslam@gmail.com</p>
+    <button class="copy-btn" onclick="copyText('alqrnawyeslam@gmail.com')">نسخ البريد</button>
+
+    <p style="margin-top:20px;">📞 +962 799148517</p>
+    <button class="copy-btn" onclick="copyText('+962799148517')">نسخ الرقم</button>
+
+    <p style="margin-top:20px;">📍 الأردن – عمّان</p>
+    <p>📸 <a href="https://instagram.com/shababi.nafas" target="_blank">shababi.nafas</a></p>
+  </div>
+</section>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  function copyText(text){
+    navigator.clipboard.writeText(text);
+    alert("تم النسخ ✅");
+  }
+
+  window.onscroll = function(){
+    document.getElementById("topBtn").style.display =
+      window.scrollY > 400 ? "block" : "none";
+  }
+</script>
+
+</body>
+</html>
+```
